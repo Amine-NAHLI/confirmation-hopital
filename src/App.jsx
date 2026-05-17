@@ -110,7 +110,7 @@ function App() {
                   <dt className="text-slate-500">Statut de sécurité</dt>
                   <dd className="font-medium text-red-600 flex items-center bg-red-50 px-2 py-0.5 rounded-md text-xs border border-red-100">
                     <Clock className="w-3.5 h-3.5 mr-1" />
-                    Expiré (> 6 heures)
+                    Expiré (&gt; 6 heures)
                   </dd>
                 </div>
               </dl>
